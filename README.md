@@ -100,6 +100,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [ThumbGlance](https://thumbglance.com/) — Preview a local YouTube thumbnail in six layouts, compare two video cards, check crops and readability, and export a preview sheet. _Free_
 - [ZeeResizer](https://resizer.zeeconvert.com/) — Resize JPG, PNG and WebP photos in the browser by pixels, centimetres, millimetres or inches, or to a target file size. _Free_
 - [Image Format Converter](https://image-format-converter.com/) — Convert one PNG, JPEG or static WebP image to PNG, WebP or JPEG in your browser, keeping transparency where the output format supports it. _Free_
+- [EXIF Cleanup AI Metadata Remover](https://exifcleanup.com/remove-ai-metadata/) — Inspect and remove C2PA Content Credentials, XMP DigitalSourceType, EXIF prompts, and GPS coordinates from JPEG, PNG, and WebP photos locally in your browser. _Freemium_
+- [ROC Toolz Image Compressor](https://roctoolz.com/image-compressor) — Compress JPG, PNG and WebP images in your browser to a target size in KB, with no sign-up and no upload. _Free_
 
 ### Finance Tools
 
@@ -240,6 +242,11 @@ A community directory of free online tools submitted by their makers — calcula
 - [Will I run out of money?](https://sundaybysunday.com/resources/tools/will-i-run-out-of-money) — See how many months your business money will last, using your bank balance, monthly income, monthly costs and one large upcoming bill. No sign-up. _Free_
 - [Paycheck50](https://paycheck50.com/) — Paycheck calculators for all 50 US states: take-home pay after federal and state taxes, plus hourly, overtime and bonus calculators. _Free_
 - [CalcHub](https://calchub-kappa-lyart.vercel.app/) — Free online calculators for profit margin, compound interest, loans, savings, zakat, currency and discounts, with plain-English guides and no sign-up. _Free_
+- [Ji Builds Tools](https://jibuilds-tools.netlify.app/) — Free browser calculators for sellers and creators covering marketplace fees, profit, pricing, taxes and hourly earnings, with optional paid templates and services. _Freemium_
+- [FuelRate Price Widget](https://fuelrate.in/widget/) — Embeddable widget showing current petrol, diesel, CNG or LPG prices for Indian cities, with the date each price was read. _Free_
+- [DeedArc Bridging Loan Calculator](https://deedarc.com/tools/bridging-loan-calculator/) — Compare UK bridging loan costs, net advance and repayment across terms, monthly rates and upfront fees, without entering personal or credit details. _Free_
+- [TallyMyTax](https://tallymytax.com/) — Free, no-signup 2026 US federal tax calculators for tips, overtime, senior, auto-loan, SALT and Schedule 1-A deductions, with plain-English guides. _Free_
+- [RichSignal Futures Calculator](https://richsignal-kr.github.io/futures-calc/en/) — Browser futures calculator for position sizing, estimated liquidation price, average entry and expectancy, with core calculations free and no signup required. _Freemium_
 
 ### Developer Tools
 
@@ -297,6 +304,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Number Base Converter](https://base-converter.com/) — Convert integers between binary, decimal and hexadecimal in your browser, with exact results for numbers larger than 64 bits and no sign-up. _Free_
 - [FormatSpot](https://formatspot.com/json-repair) — Repair broken or truncated LLM JSON in your browser and convert it to CSV, YAML, SQL, TypeScript, Zod, JSON Schema or XML. _Free_
 - [Rowtation](https://rowtation.pages.dev/) — Open, view, sort, search and edit CSV, TSV, JSON, NDJSON and XML files in the browser, then export to any of those formats. _Free_
+- [Prism](https://thamaraiselvans2005.github.io/prism/) — Compare JSON translation files for missing or empty keys and changed placeholders locally, with a multilingual checkout-label fit example. _Free_
+- [ControllerTest](https://controllertest.com/tools/) — Test controller buttons, sticks, triggers and vibration in your browser, with stick-drift, circularity, deadzone, mapping and HID diagnostics, no sign-up. _Free_
 
 ### Calculator Tools
 
@@ -530,6 +539,12 @@ A community directory of free online tools submitted by their makers — calcula
 - [DestinyField](https://destinyfield.com) — BaZi chart, feng shui Kua and flying-star calculators, Chinese zodiac and auspicious-date tools that run instantly in your browser. _Freemium_
 - [HenMath](https://henmath.com) — Free backyard chicken flock planner with coop, feed and egg-cost calculators, a breed database, and US city chicken-rule guides. _Free_
 - [RafterNest](https://www.rafternest.com) — Free home renovation calculators for paint, flooring, roofing and material costs, with DIY guides explaining measurements, waste factors and price ranges. _Free_
+- [FruitNBites Tools](https://tools.fruitnbites.com/) — 69 free browser calculators and converters including invoice generator, overtime, Amazon ACOS, Etsy profit and cups-to-grams, processed locally without signup. _Free_
+- [SitPanda](https://sitpanda.com) — Sixty-nine free finance, health, math, date and everyday calculators with formulas shown, including EMI, BMI, compound interest and Zakat, no signup. _Free_
+- [CalcFind](https://calcfind.com/) — Free calculators for money, percentages, dates, math and home projects, with step-by-step working and a paper tape on the main calculator. _Free_
+- [Home Sale Net Proceeds Calculator](https://realtorsmatch.com/home-sale-net-proceeds-calculator) — Estimates what a US home seller keeps after loan payoffs, agent fees and closing costs, compares three prices and prints a net sheet. _Free_
+- [Solvezi Scientific Calculator](https://www.solvezi.com/math-tools/scientific-calculator) — Free online scientific calculator with trigonometry, logarithms, powers, roots and factorials, DEG and RAD modes, memory functions and no sign-up required. _Free_
+- [Electric Trike Range Calculator](https://etrikeparts.com/electric-trike-range-calculator) — Estimate electric trike range from battery voltage, capacity, load, speed, terrain, temperature and pedaling, then compare the same trip at other speeds. _Free_
 
 ### AI Tools
 
@@ -547,6 +562,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [AI Watermark Remover](https://sora2watermarkremover.net/) — Remove watermarks, logos and text overlays from videos, images and GIFs with AI; limited free image attempts, video processing needs sign-in and credits. _Freemium_
 - [WorkBuddy Skill Directory](https://workbuddyskill.com/skills/) — Chinese-language directory of thirty-seven WorkBuddy skills with search, scene, source and rating filters, plus installation notes and source links. _Freemium_
 - [AI Hairstyle Changer](https://hairstyleaichanger.com/) — Analyze face shape and preview hairstyles and colors on a selfie; diagnosis is free, try-ons use sign-in credits and paid packs. _Freemium_
+- [Free Transcript Generator](https://freetranscriptgenerator.pages.dev/) — Get YouTube transcripts, convert audio to text, create summaries and download SRT, VTT or TXT captions free without signup. _Free_
+- [WhatFishIsThis](https://whatfishisthis.com/) — Identify a fish from one uploaded photo and compare the likely matches and look-alikes, with up to 10 free scans before any sign-up. _Freemium_
 
 ### Writing Tools
 
@@ -586,6 +603,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [OpenMeWhen](https://openmewhen.app/) — Write up to six Open When letters for free and share them in one link without creating an account. _Freemium_
 - [NameForge](https://names.aicrawl.de) — Free full-name generator from real SSA 1880-2025 baby-name data and Census 2020 surnames, by era, style, meaning, origin and letter. _Free_
 - [Bold Text Generator](https://huain12.github.io/bold-text-generator/) — Convert plain text into bold and 25 other Unicode styles, preview them live, then copy and paste anywhere online. _Free_
+- [Web2MD Text to Markdown](https://web2md.org/text-to-markdown) — Paste plain text, rich text or HTML from Docs, Word or a webpage and download clean Markdown as a .md file. _Freemium_
+- [Cursive Generator](https://cursivegenerator.studio/) — Turns words into cursive in 20 handwriting styles, with copyable script text, transparent PNG downloads and printable practice worksheets for tracing. _Free_
 
 ### Education Tools
 
@@ -652,6 +671,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [Pinball Pop Classic Pinball](https://pinballpop.fun/classic-pinball) — Play classic browser pinball with three balls, lighting red and gold POP bumpers to build a lasting score multiplier. _Free_
 - [Gumivoo (DleCentral)](https://dlecentral.com/play/gumivoo) — Play a daily or practice spatial puzzle: slice a jelly shape into two pieces and slide them into a perfect square, no account. _Free_
 - [GamesHaven](https://www.getgameshaven.com/) — Play three free browser arcade games, a space shooter, mountain climbing game and island adventure, with no download or account required. _Free_
+- [Otterhop — The Daily Skip](https://otterhopgame.com/) — Free browser trivia game where you type the longest valid answer across seven daily timed rounds or unlimited practice in five topic packs. _Free_
+- [ChalkPick](https://chalkpick.com/) — Free classroom tools for teachers including a spin wheel, name picker, group generator, timers, noise meter and seating chart, without sign-up. _Free_
+- [Stampdle](https://stampdle.com/) — Guess a fictional traveller's country from written clues about everyday life, with distance and direction hints, in unlimited rounds or one shared daily puzzle. _Free_
+- [English Pronunciation Checker by English Flow](https://englishflowofficial.github.io/tools/english-pronunciation-checker.html) — Paste any English sentence, hear it spoken, record yourself, and get word-by-word pronunciation feedback in your browser, free with no sign-up. _Free_
 
 ### PDF Tools
 
@@ -698,6 +721,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [Print Grid Fit](https://printgridfit.com/) — Free printable graph paper PDFs in US Letter and A4 with exact square counts and a printed ruler scale check without login. _Free_
 - [CECO PDF](https://cecopdf.com/) — Replace a wrong word in a PDF or scan in the document's own font, with page-by-page comparison; download requires email confirmation. _Freemium_
 - [Toolful](https://toolful.app/) — Free PDF, image and calculator tools that run locally in your browser, with no upload, account, watermark or daily quota. _Free_
+- [Scanned PDF Checker](https://ksj.lv/en/sharepoint-tools/scanned-pdf-checker/) — Check PDF files in your browser for pages without a text layer and for mixed text and scans; files are not uploaded. _Free_
+- [PDF Fan OCR](https://pdf.fan/ocr-pdf/) — PDF Fan adds a searchable text layer to scanned PDFs in the browser and keeps the original page appearance. _Free_
+- [YearSheet 2027](https://suyuelab.com/yearsheet/) — Browser-based 2027 wall calendar PDF generator with local .ics import, 22-country holidays, and print-ready A4, Letter, Arch D 24x36, A0, and A1 vector exports. _Free_
 
 ### Productivity Tools
 
@@ -763,6 +789,13 @@ A community directory of free online tools submitted by their makers — calcula
 - [ContractMint](https://contractmint-8b6.pages.dev) — Draft freelance statements of work, consulting agreements, monthly retainers, and NDAs locally in your browser, with vector PDF export and zero uploads. _Freemium_
 - [Simple Counter](https://www.simplecounter.net/) — Free online counters for clicks, tally marks, reps, people and countdowns, with printable tally sheets and no signup needed. _Free_
 - [LetsRandomize](https://letsrandomize.org) — Free collection of 36 browser random tools including a spinning wheel, list randomizer and team generator, with a paid Pro workspace planned. _Freemium_
+- [Solvezi What is Today](https://www.solvezi.com/datetime-tools/what-is-today) — Shows today's date, day and live local time in multiple formats, with week number, day of year and year progress. _Free_
+- [Screentell](https://screentell.com/) — Record screen, camera and audio in your browser, then trim, crop, speed up and add focus zoom before exporting video. _Freemium_
+- [ShortcutGrid](https://shortcutgrid.com) — Search keyboard shortcuts, copy Unicode symbols, check Alt codes and CLI commands, and download free printable cheat sheets for Windows, macOS and Linux. _Free_
+- [CSV to ICS Converter](https://ami3466.github.io/browser-extensions/tools/csv-to-ics.html) — Converts a spreadsheet of dates into an ICS calendar file in the browser, with US or day-first dates and a preview before download. _Free_
+- [EPUB Reader + EPUB to TXT by ToolsOfWeb](https://www.toolsofweb.com/tools/file/epub-reader) — Free in-browser EPUB reader with search, bookmarks and TXT or ZIP chapter export; files never uploaded, DRM-free books only. _Free_
+- [PR Preparation Checklist by Pier Immigration](https://pierimmigration.com/quiz/) — Free interactive checklist for Singapore PR applicants covering route, documents, consistency checks and preparation tasks, with official ICA references and no approval prediction. _Free_
+- [Singapore PR Timeline Planner by Pier Immigration](https://pierimmigration.com/timeline/) — Free planner that builds a Singapore PR or citizenship preparation sequence from route, intended filing date, records status and prior application history. _Free_
 
 ### Travel Tools
 
@@ -776,6 +809,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [Checked Baggage Allowance Table for Arab Airlines](https://khasmak.com/en/tools/baggage-allowance/) — Lists checked baggage allowance by fare for 9 Arab airlines, taken from each airline's official page with source link and check date. _Free_
 - [Flight Map World](https://flightmapworld.com/map) — Shows nonstop destinations from any airport on an interactive map, with filters for budget, month and flight time. _Free_
 - [Sea Distance Calculator](https://seadistancecalculator.com/) — Calculate nautical miles between ports and estimate voyage duration and arrival time using a departure date and vessel speed. _Free_
+- [Biking Network GPX Editor](https://biking.network/gpx/) — Plan a bike route on real roads or edit a GPX file, check surface and climbs, and save it as GPX, TCX or FIT. _Free_
+- [NomadicWade Travel Tools](https://www.nomadicwade.com/tools) — Free browser tools for trip planning: visa checker, carry-on size checker, trip planner, cost calculator and more. No account needed. _Free_
+- [EasyToolsNest Live Flight Tracker](https://easytoolsnest.com/tools/uae-airport-flight-status) — Check live departures and arrivals for UAE airports by flight number, airline or city, free in your browser without signup. _Free_
 
 ### Design Tools
 
@@ -795,6 +831,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [E-Card Maker](https://huain12.github.io/ecard-maker/) — Create animated greeting cards in your browser from templates for birthdays, weddings, anniversaries and festivals, then download or share them. _Free_
 - [FontTry](https://fonttry.com/) — Preview fonts listed for commercial use with your own text, check missing glyphs, and export styled titles as transparent PNG files. _Free_
 - [CadToPage DXF and DWG to PDF](https://cadtopage.com/) — Open supported 2D DXF and DWG drawings in your browser, see which entities could not be drawn, and export a fitted A4 raster PDF. _Free_
+- [AnimCut](https://animcut.com/) — Create animated explainer videos, flight maps, chart races and counters in your browser, with free 720p no-watermark MP4 export. _Freemium_
+- [Seeli Free PSD Viewer](https://seeli.ai/tools/psd-viewer) — View PSD layers and check transparent PNG edges for white-halo fringes locally in your browser, with no login or file upload. _Free_
+- [ShadowLampMaker](https://shadowlampmaker.com/) — Browser CAD tool converting silhouettes into 3D-printable 3MF and STL wall shadow lamp kits, with free tolerance coupons and optics calculator. _Freemium_
 
 ### SEO Tools
 
@@ -819,12 +858,13 @@ A community directory of free online tools submitted by their makers — calcula
 - [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) — Scores one web page out of 100 across 31 on-page and technical SEO checks, with plain-English fixes and a report link to share. _Free_
 - [Enfect Bulk URL Checker](https://www.enfect.com/url-tools/bulk-checker) — Check HTTP status codes and response times for lists of URLs, find broken links, and export results to CSV without signup. _Free_
 - [QueryMint](https://querymint.pages.dev/) — Analyze Google Search Console CSV exports locally to detect keyword cannibalization, striking-distance CTR opportunities and topic clusters; free up to 2,500 rows. _Freemium_
+- [NitroSERP Technical SEO & AI Visibility Auditor](https://www.nitroserp.com/tools/technical-seo-audit) — Audit a live webpage for canonical tags, hreflang, JSON-LD schema, robots.txt AI crawler rules and llms.txt, with Markdown report export. _Free_
 
 ### Social Media Tools
 
 - [PrivPeek](https://privpeek.com/) — View public Instagram profiles, posts and Reels without logging in, and download one public video as an MP4 file. _Free_
 - [Unfollowers Tracker](https://unfollowertrackers.com) — Free Instagram unfollowers tracker — upload your data export to see who unfollowed you, no login needed. _Free_
-- [ClipVault](https://clipvaultsave.com) — Save clips from 32 ready platforms without signup, with batch creator archives, playlists and separate subtitle downloads where available. _Freemium_
+- [ClipVault](https://clipvaultsave.com) — Save clips from 45 ready platforms without signup, with batch creator archives, playlists, subtitle downloads and Markdown transcripts where available. _Freemium_
 - [Username Generator Online](https://usernamegeneratoronline.com) — Generate 20 username ideas per click for Instagram, TikTok and gaming, with platform, style and length options and no sign-up. _Free_
 - [Short-Form Video Safe Zone & Specs Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) — Check 9:16 caption safe zones, aspect ratios, durations and export limits for TikTok, Instagram Reels and YouTube Shorts with no sign-up. _Free_
 - [AnySave](https://any-save.com/) — Save local copies of your own videos from supported public links in the browser, with creator guides and no account. _Free_
@@ -866,16 +906,20 @@ A community directory of free online tools submitted by their makers — calcula
 - [SoundboardTap](https://soundboardtap.com/) — Play browser-synthesized Web Audio soundboard presets, customize a pad board, and export WAV clips locally without installing anything. _Free_
 - [Fix My Speaker](https://huain12.github.io/fix-my-speaker/) — Play speaker cleaning, water eject, stereo, bass, sweep and tone generator sounds free in your browser, with no sign-up required. _Free_
 - [SemitoneDock WAV Pitch Changer](https://semitonedock.com/) — Change the pitch of a 16-bit WAV file by whole semitones in your browser without changing its duration; a separate page transposes chords. _Free_
+- [The Audio Stuff Speaker Test](https://theaudiostuff.com/tools/speaker-test/) — Test left and right channels, phase, bass and treble on speakers or headphones in your browser, free with no account. _Free_
+- [Speaker Cleaner Tool](https://speakercleanertool.com) — Plays timed cleaning tones through your phone speaker in the browser to help loosen light dust and water droplets, no account needed. _Free_
 
 ### Hindi Tools
 
 - [SabMuft](https://sabmuft.in/) — Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark. _Free_
+- [Panchang.cloud](https://panchang.cloud/hi) — Free daily Aaj Ka Panchang in Hindi and English with city-sunrise tithi, nakshatra, Rahu Kaal, Choghadiya, Abhijit Muhurat, and festival calendar. _Free_
 
 ### Pets / Animal Care
 
 - [CatSafeCheck Universal Safety Lookup](https://catsafecheck.com/tools/universal-lookup) — Check whether foods, houseplants, essential oils and household products are safe or toxic for cats. _Free_
 - [Pet OrangeStars](https://pet.leaforangestars.com/) — Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides. _Free_
 - [Dotdog](https://www.dotdog.net) — Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight. _Free_
+- [PetCalcly](https://petcalcly.com/) — Free calculators for dogs, cats, fish and birds covering age, feeding, calories, pregnancy, weight and care costs, with formulas and worked examples shown. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned

@@ -1,0 +1,115 @@
+name: Batch thanks and close
+
+"on":
+  pull_request_target:
+    types: [closed]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+env:
+  DRY_RUN: "false"
+
+jobs:
+  thanks:
+    if: github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comment thanks and close included submissions
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const body = context.payload.pull_request.body || '';
+            const selfNumber = context.payload.pull_request.number;
+            const dryRun = process.env.DRY_RUN === 'true';
+            const marker = '<!-- awesome-batch-thanks -->';
+
+            function sectionNumbers(heading) {
+              const lines = body.split(/\r?\n/);
+              const nums = [];
+              let inside = false;
+              for (const line of lines) {
+                if (/^#{1,6}\s+/.test(line)) {
+                  inside = line.replace(/^#{1,6}\s+/, '').trim().toLowerCase() === heading;
+                  continue;
+                }
+                if (inside) {
+                  for (const m of line.matchAll(/#(\d+)/g)) nums.push(Number(m[1]));
+                }
+              }
+              return [...new Set(nums)].filter(n => n !== selfNumber);
+            }
+
+            const jobs = [
+              {
+                numbers: sectionNumbers('included in this batch'),
+                message: 'Added and live 🎉 Your tool is now listed in the directory. Thanks for submitting! If you like the project, a ⭐ star on the repo helps us grow.'
+              },
+              {
+                numbers: sectionNumbers('updated in this batch'),
+                message: 'Updated and live 🎉 Your tool listing has been refreshed in the directory. Thanks for submitting! If you like the project, a ⭐ star on the repo helps us grow.'
+              }
+            ];
+
+            if (jobs.every(j => j.numbers.length === 0)) {
+              core.info('No "Included in this batch" section found — nothing to do.');
+              return;
+            }
+
+            for (const job of jobs) {
+              for (const number of job.numbers) {
+                try {
+                  const { data: item } = await github.rest.issues.get({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    issue_number: number
+                  });
+                  if (item.state === 'closed') {
+                    core.info(`#${number}: already closed, skipping.`);
+                    continue;
+                  }
+                  const comments = await github.paginate(github.rest.issues.listComments, {
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    issue_number: number,
+                    per_page: 100
+                  });
+                  if (comments.some(c => (c.body || '').includes(marker))) {
+                    core.info(`#${number}: thanks already posted, skipping comment.`);
+                  } else if (dryRun) {
+                    core.info(`#${number}: DRY RUN would comment: ${job.message}`);
+                  } else {
+                    await github.rest.issues.createComment({
+                      owner: context.repo.owner,
+                      repo: context.repo.repo,
+                      issue_number: number,
+                      body: `${job.message}\n\n${marker}`
+                    });
+                    core.info(`#${number}: thanks posted.`);
+                  }
+                  if (dryRun) {
+                    core.info(`#${number}: DRY RUN would close.`);
+                  } else if (item.pull_request) {
+                    await github.rest.pulls.update({
+                      owner: context.repo.owner,
+                      repo: context.repo.repo,
+                      pull_number: number,
+                      state: 'closed'
+                    });
+                    core.info(`#${number}: PR closed.`);
+                  } else {
+                    await github.rest.issues.update({
+                      owner: context.repo.owner,
+                      repo: context.repo.repo,
+                      issue_number: number,
+                      state: 'closed',
+                      state_reason: 'completed'
+                    });
+                    core.info(`#${number}: issue closed.`);
+                  }
+                } catch (err) {
+                  core.warning(`#${number}: failed — ${err.message}`);
+                }
+              }
+            }

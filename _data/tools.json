@@ -1291,6 +1291,46 @@
     "featured": false
   },
   {
+    "name": "Ji Builds Tools",
+    "url": "https://jibuilds-tools.netlify.app/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Free browser calculators for sellers and creators covering marketplace fees, profit, pricing, taxes and hourly earnings, with optional paid templates and services.",
+    "featured": false
+  },
+  {
+    "name": "FuelRate Price Widget",
+    "url": "https://fuelrate.in/widget/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Embeddable widget showing current petrol, diesel, CNG or LPG prices for Indian cities, with the date each price was read.",
+    "featured": false
+  },
+  {
+    "name": "DeedArc Bridging Loan Calculator",
+    "url": "https://deedarc.com/tools/bridging-loan-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Compare UK bridging loan costs, net advance and repayment across terms, monthly rates and upfront fees, without entering personal or credit details.",
+    "featured": false
+  },
+  {
+    "name": "TallyMyTax",
+    "url": "https://tallymytax.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free, no-signup 2026 US federal tax calculators for tips, overtime, senior, auto-loan, SALT and Schedule 1-A deductions, with plain-English guides.",
+    "featured": false
+  },
+  {
+    "name": "RichSignal Futures Calculator",
+    "url": "https://richsignal-kr.github.io/futures-calc/en/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Browser futures calculator for position sizing, estimated liquidation price, average entry and expectancy, with core calculations free and no signup required.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -1456,6 +1496,22 @@
     "category": "AI Tools",
     "pricing": "Freemium",
     "description": "Analyze face shape and preview hairstyles and colors on a selfie; diagnosis is free, try-ons use sign-in credits and paid packs.",
+    "featured": false
+  },
+  {
+    "name": "Free Transcript Generator",
+    "url": "https://freetranscriptgenerator.pages.dev/",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "description": "Get YouTube transcripts, convert audio to text, create summaries and download SRT, VTT or TXT captions free without signup.",
+    "featured": false
+  },
+  {
+    "name": "WhatFishIsThis",
+    "url": "https://whatfishisthis.com/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Identify a fish from one uploaded photo and compare the likely matches and look-alikes, with up to 10 free scans before any sign-up.",
     "featured": false
   },
   {
@@ -1745,6 +1801,22 @@
     "category": "Writing Tools",
     "pricing": "Free",
     "description": "Convert plain text into bold and 25 other Unicode styles, preview them live, then copy and paste anywhere online.",
+    "featured": false
+  },
+  {
+    "name": "Web2MD Text to Markdown",
+    "url": "https://web2md.org/text-to-markdown",
+    "category": "Writing Tools",
+    "pricing": "Freemium",
+    "description": "Paste plain text, rich text or HTML from Docs, Word or a webpage and download clean Markdown as a .md file.",
+    "featured": false
+  },
+  {
+    "name": "Cursive Generator",
+    "url": "https://cursivegenerator.studio/",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "description": "Turns words into cursive in 20 handwriting styles, with copyable script text, transparent PNG downloads and printable practice worksheets for tracing.",
     "featured": false
   },
   {
@@ -2172,6 +2244,22 @@
     "featured": false
   },
   {
+    "name": "Prism",
+    "url": "https://thamaraiselvans2005.github.io/prism/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Compare JSON translation files for missing or empty keys and changed placeholders locally, with a multilingual checkout-label fit example.",
+    "featured": false
+  },
+  {
+    "name": "ControllerTest",
+    "url": "https://controllertest.com/tools/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Test controller buttons, sticks, triggers and vibration in your browser, with stick-drift, circularity, deadzone, mapping and HID diagnostics, no sign-up.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -2516,6 +2604,30 @@
     "category": "PDF Tools",
     "pricing": "Free",
     "description": "Free PDF, image and calculator tools that run locally in your browser, with no upload, account, watermark or daily quota.",
+    "featured": false
+  },
+  {
+    "name": "Scanned PDF Checker",
+    "url": "https://ksj.lv/en/sharepoint-tools/scanned-pdf-checker/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Check PDF files in your browser for pages without a text layer and for mixed text and scans; files are not uploaded.",
+    "featured": false
+  },
+  {
+    "name": "PDF Fan OCR",
+    "url": "https://pdf.fan/ocr-pdf/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "PDF Fan adds a searchable text layer to scanned PDFs in the browser and keeps the original page appearance.",
+    "featured": false
+  },
+  {
+    "name": "YearSheet 2027",
+    "url": "https://suyuelab.com/yearsheet/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Browser-based 2027 wall calendar PDF generator with local .ics import, 22-country holidays, and print-ready A4, Letter, Arch D 24x36, A0, and A1 vector exports.",
     "featured": false
   },
   {
@@ -3129,6 +3241,38 @@
     "featured": false
   },
   {
+    "name": "Otterhop — The Daily Skip",
+    "url": "https://otterhopgame.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Free browser trivia game where you type the longest valid answer across seven daily timed rounds or unlimited practice in five topic packs.",
+    "featured": false
+  },
+  {
+    "name": "ChalkPick",
+    "url": "https://chalkpick.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Free classroom tools for teachers including a spin wheel, name picker, group generator, timers, noise meter and seating chart, without sign-up.",
+    "featured": false
+  },
+  {
+    "name": "Stampdle",
+    "url": "https://stampdle.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Guess a fictional traveller's country from written clues about everyday life, with distance and direction hints, in unlimited rounds or one shared daily puzzle.",
+    "featured": false
+  },
+  {
+    "name": "English Pronunciation Checker by English Flow",
+    "url": "https://englishflowofficial.github.io/tools/english-pronunciation-checker.html",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Paste any English sentence, hear it spoken, record yourself, and get word-by-word pronunciation feedback in your browser, free with no sign-up.",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -3498,6 +3642,30 @@
     "featured": false
   },
   {
+    "name": "Biking Network GPX Editor",
+    "url": "https://biking.network/gpx/",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "description": "Plan a bike route on real roads or edit a GPX file, check surface and climbs, and save it as GPX, TCX or FIT.",
+    "featured": false
+  },
+  {
+    "name": "NomadicWade Travel Tools",
+    "url": "https://www.nomadicwade.com/tools",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "description": "Free browser tools for trip planning: visa checker, carry-on size checker, trip planner, cost calculator and more. No account needed.",
+    "featured": false
+  },
+  {
+    "name": "EasyToolsNest Live Flight Tracker",
+    "url": "https://easytoolsnest.com/tools/uae-airport-flight-status",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "description": "Check live departures and arrivals for UAE airports by flight number, airline or city, free in your browser without signup.",
+    "featured": false
+  },
+  {
     "category": "Design Tools",
     "description": "Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export.",
     "featured": false,
@@ -3623,6 +3791,30 @@
     "category": "Design Tools",
     "pricing": "Free",
     "description": "Open supported 2D DXF and DWG drawings in your browser, see which entities could not be drawn, and export a fitted A4 raster PDF.",
+    "featured": false
+  },
+  {
+    "name": "AnimCut",
+    "url": "https://animcut.com/",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "description": "Create animated explainer videos, flight maps, chart races and counters in your browser, with free 720p no-watermark MP4 export.",
+    "featured": false
+  },
+  {
+    "name": "Seeli Free PSD Viewer",
+    "url": "https://seeli.ai/tools/psd-viewer",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "View PSD layers and check transparent PNG edges for white-halo fringes locally in your browser, with no login or file upload.",
+    "featured": false
+  },
+  {
+    "name": "ShadowLampMaker",
+    "url": "https://shadowlampmaker.com/",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "description": "Browser CAD tool converting silhouettes into 3D-printable 3MF and STL wall shadow lamp kits, with free tolerance coupons and optics calculator.",
     "featured": false
   },
   {
@@ -5187,6 +5379,54 @@
     "featured": false
   },
   {
+    "name": "FruitNBites Tools",
+    "url": "https://tools.fruitnbites.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "69 free browser calculators and converters including invoice generator, overtime, Amazon ACOS, Etsy profit and cups-to-grams, processed locally without signup.",
+    "featured": false
+  },
+  {
+    "name": "SitPanda",
+    "url": "https://sitpanda.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Sixty-nine free finance, health, math, date and everyday calculators with formulas shown, including EMI, BMI, compound interest and Zakat, no signup.",
+    "featured": false
+  },
+  {
+    "name": "CalcFind",
+    "url": "https://calcfind.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free calculators for money, percentages, dates, math and home projects, with step-by-step working and a paper tape on the main calculator.",
+    "featured": false
+  },
+  {
+    "name": "Home Sale Net Proceeds Calculator",
+    "url": "https://realtorsmatch.com/home-sale-net-proceeds-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimates what a US home seller keeps after loan payoffs, agent fees and closing costs, compares three prices and prints a net sheet.",
+    "featured": false
+  },
+  {
+    "name": "Solvezi Scientific Calculator",
+    "url": "https://www.solvezi.com/math-tools/scientific-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free online scientific calculator with trigonometry, logarithms, powers, roots and factorials, DEG and RAD modes, memory functions and no sign-up required.",
+    "featured": false
+  },
+  {
+    "name": "Electric Trike Range Calculator",
+    "url": "https://etrikeparts.com/electric-trike-range-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate electric trike range from battery voltage, capacity, load, speed, terrain, temperature and pedaling, then compare the same trip at other speeds.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -5393,7 +5633,7 @@
   },
   {
     "category": "Social Media Tools",
-    "description": "Save clips from 32 ready platforms without signup, with batch creator archives, playlists and separate subtitle downloads where available.",
+    "description": "Save clips from 45 ready platforms without signup, with batch creator archives, playlists, subtitle downloads and Markdown transcripts where available.",
     "featured": false,
     "name": "ClipVault",
     "pricing": "Freemium",
@@ -5762,6 +6002,14 @@
     "featured": false
   },
   {
+    "name": "NitroSERP Technical SEO & AI Visibility Auditor",
+    "url": "https://www.nitroserp.com/tools/technical-seo-audit",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "description": "Audit a live webpage for canonical tags, hreflang, JSON-LD schema, robots.txt AI crawler rules and llms.txt, with Markdown report export.",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
@@ -5866,12 +6114,36 @@
     "featured": false
   },
   {
+    "name": "The Audio Stuff Speaker Test",
+    "url": "https://theaudiostuff.com/tools/speaker-test/",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Test left and right channels, phase, bass and treble on speakers or headphones in your browser, free with no account.",
+    "featured": false
+  },
+  {
+    "name": "Speaker Cleaner Tool",
+    "url": "https://speakercleanertool.com",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Plays timed cleaning tones through your phone speaker in the browser to help loosen light dust and water droplets, no account needed.",
+    "featured": false
+  },
+  {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
     "featured": false,
     "name": "SabMuft",
     "pricing": "Free",
     "url": "https://sabmuft.in/"
+  },
+  {
+    "name": "Panchang.cloud",
+    "url": "https://panchang.cloud/hi",
+    "category": "Hindi Tools",
+    "pricing": "Free",
+    "description": "Free daily Aaj Ka Panchang in Hindi and English with city-sunrise tithi, nakshatra, Rahu Kaal, Choghadiya, Abhijit Muhurat, and festival calendar.",
+    "featured": false
   },
   {
     "name": "ToolsOfWeb",
@@ -6218,6 +6490,62 @@
     "featured": false
   },
   {
+    "name": "Solvezi What is Today",
+    "url": "https://www.solvezi.com/datetime-tools/what-is-today",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Shows today's date, day and live local time in multiple formats, with week number, day of year and year progress.",
+    "featured": false
+  },
+  {
+    "name": "Screentell",
+    "url": "https://screentell.com/",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "description": "Record screen, camera and audio in your browser, then trim, crop, speed up and add focus zoom before exporting video.",
+    "featured": false
+  },
+  {
+    "name": "ShortcutGrid",
+    "url": "https://shortcutgrid.com",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Search keyboard shortcuts, copy Unicode symbols, check Alt codes and CLI commands, and download free printable cheat sheets for Windows, macOS and Linux.",
+    "featured": false
+  },
+  {
+    "name": "CSV to ICS Converter",
+    "url": "https://ami3466.github.io/browser-extensions/tools/csv-to-ics.html",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Converts a spreadsheet of dates into an ICS calendar file in the browser, with US or day-first dates and a preview before download.",
+    "featured": false
+  },
+  {
+    "name": "EPUB Reader + EPUB to TXT by ToolsOfWeb",
+    "url": "https://www.toolsofweb.com/tools/file/epub-reader",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free in-browser EPUB reader with search, bookmarks and TXT or ZIP chapter export; files never uploaded, DRM-free books only.",
+    "featured": false
+  },
+  {
+    "name": "PR Preparation Checklist by Pier Immigration",
+    "url": "https://pierimmigration.com/quiz/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free interactive checklist for Singapore PR applicants covering route, documents, consistency checks and preparation tasks, with official ICA references and no approval prediction.",
+    "featured": false
+  },
+  {
+    "name": "Singapore PR Timeline Planner by Pier Immigration",
+    "url": "https://pierimmigration.com/timeline/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free planner that builds a Singapore PR or citizenship preparation sequence from route, intended filing date, records status and prior application history.",
+    "featured": false
+  },
+  {
     "name": "Altworthy",
     "url": "https://altworthy.com/",
     "description": "Compare up to four alternatives to Big Tech apps and check dated sources for ownership, pricing and licensing.",
@@ -6498,6 +6826,22 @@
     "featured": false
   },
   {
+    "name": "EXIF Cleanup AI Metadata Remover",
+    "url": "https://exifcleanup.com/remove-ai-metadata/",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "description": "Inspect and remove C2PA Content Credentials, XMP DigitalSourceType, EXIF prompts, and GPS coordinates from JPEG, PNG, and WebP photos locally in your browser.",
+    "featured": false
+  },
+  {
+    "name": "ROC Toolz Image Compressor",
+    "url": "https://roctoolz.com/image-compressor",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Compress JPG, PNG and WebP images in your browser to a target size in KB, with no sign-up and no upload.",
+    "featured": false
+  },
+  {
     "category": "Pets / Animal Care",
     "description": "Check whether foods, houseplants, essential oils and household products are safe or toxic for cats.",
     "featured": false,
@@ -6519,6 +6863,14 @@
     "category": "Pets / Animal Care",
     "pricing": "Free",
     "description": "Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight.",
+    "featured": false
+  },
+  {
+    "name": "PetCalcly",
+    "url": "https://petcalcly.com/",
+    "category": "Pets / Animal Care",
+    "pricing": "Free",
+    "description": "Free calculators for dogs, cats, fish and birds covering age, feeding, calories, pregnancy, weight and care costs, with formulas and worked examples shown.",
     "featured": false
   }
 ]
