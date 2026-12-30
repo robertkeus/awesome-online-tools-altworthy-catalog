@@ -1,8 +1,10 @@
 name: Batch thanks and close
 
 "on":
-  pull_request_target:
-    types: [closed]
+  push:
+    branches: [main]
+    paths:
+      - "_data/tools.json"
 
 permissions:
   issues: write
@@ -13,15 +15,14 @@ env:
 
 jobs:
   thanks:
-    if: github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     steps:
       - name: Comment thanks and close included submissions
         uses: actions/github-script@v7
         with:
           script: |
-            const body = context.payload.pull_request.body || '';
-            const selfNumber = context.payload.pull_request.number;
+            const body = (context.payload.commits || []).map(c => c.message).join('\n');
+            const selfNumber = 0;
             const dryRun = process.env.DRY_RUN === 'true';
             const marker = '<!-- awesome-batch-thanks -->';
 
