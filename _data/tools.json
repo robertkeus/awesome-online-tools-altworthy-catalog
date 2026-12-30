@@ -6218,6 +6218,14 @@
     "featured": false
   },
   {
+    "name": "Altworthy",
+    "url": "https://altworthy.com/",
+    "description": "Compare up to four alternatives to Big Tech apps and check dated sources for ownership, pricing and licensing.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
